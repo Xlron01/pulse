@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PULSE — AI Fitness Coaching</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter+Tight:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Glassmorphism SVG Filter (verbatim from Glassmorphism v2 engine) -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;pointer-events:none;overflow:hidden">
+    <defs>
+      <filter id="glass-filter-v2" colorInterpolationFilters="sRGB"
+              x="0%" y="0%" width="100%" height="100%">
+        <feImage href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20400%20200%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22rg%22%20x1%3D%22100%25%22%20y1%3D%220%25%22%20x2%3D%220%25%22%20y2%3D%220%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230000%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22red%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%220%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230000%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22blue%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22400%22%20height%3D%22200%22%20fill%3D%22black%22/%3E%3Crect%20width%3D%22400%22%20height%3D%22200%22%20rx%3D%2220.0%22%20fill%3D%22url%28%23rg%29%22/%3E%3Crect%20width%3D%22400%22%20height%3D%22200%22%20rx%3D%2220.0%22%20fill%3D%22url%28%23bg%29%22%20style%3D%22mix-blend-mode%3Adifference%22/%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%22386%22%20height%3D%22186%22%20rx%3D%2220.0%22%20fill%3D%22hsl%280%200%25%2050.0%25%20/%200.93%29%22%20style%3D%22filter%3Ablur%2818px%29%22/%3E%3C/svg%3E"
+                 x="0" y="0" width="100%" height="100%"
+                 preserveAspectRatio="none" result="map"/>
+        <feDisplacementMap in="SourceGraphic" in2="map" scale="-180.0"
+                           xChannelSelector="R" yChannelSelector="G" result="dispRed"/>
+        <feColorMatrix in="dispRed" type="matrix"
+                       values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="red"/>
+        <feDisplacementMap in="SourceGraphic" in2="map" scale="-170.0"
+                           xChannelSelector="R" yChannelSelector="G" result="dispGreen"/>
+        <feColorMatrix in="dispGreen" type="matrix"
+                       values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="green"/>
+        <feDisplacementMap in="SourceGraphic" in2="map" scale="-160.0"
+                           xChannelSelector="R" yChannelSelector="G" result="dispBlue"/>
+        <feColorMatrix in="dispBlue" type="matrix"
+                       values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="blue"/>
+        <feBlend in="red" in2="green" mode="screen" result="rg"/>
+        <feBlend in="rg"  in2="blue"  mode="screen" result="output"/>
+        <feGaussianBlur in="output" stdDeviation="0.00"/>
+      </filter>
+    </defs>
+  </svg>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       SECTION 1 — HERO
+       Structure is verbatim from hero_contract.html.
+       Only {{placeholders}} are filled.
+       ═══════════════════════════════════════════════════════ -->
+  <div class="hero-shell">
+
+    <nav class="hero-nav">
+      <div class="nav-inner">
+        <div class="nav-logo">PULSE</div>
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#social">Results</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#">Start Free</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Background: CSS gradient via .hero-shell override — no media element needed -->
+    <!-- Overlay: commented out — gradient has enough depth
+    <div class="hero-bg--overlay"></div>
+    -->
+
+    <section class="hero-region">
+      <span class="hero-badge">AI-Powered &middot; Personalized &middot; Proven</span>
+      <h1 class="hero-headline">Train smarter.<br><em>Not harder.</em></h1>
+      <p class="hero-sub">PULSE learns your body, adapts your plan, and pushes you exactly when it matters. Your AI coach — always on, always improving.</p>
+      <div class="hero-cta">
+        <button class="hero-btn hero-btn--primary">Start Training Free &rarr;</button>
+        <button class="hero-btn hero-btn--ghost">Watch How It Works</button>
+      </div>
+    </section>
+
+    <div class="hero-rail">
+      <div class="rail-inner">
+        <span class="rail-stat">50K+ Athletes</span>
+        <span class="rail-stat">94% Retention</span>
+        <span class="rail-stat">3.2&times; Faster Results</span>
+      </div>
+    </div>
+
+  </div>
+  <!-- /hero-shell -->
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       SECTION 2 — FEATURES
+       ═══════════════════════════════════════════════════════ -->
+  <section class="features-section" id="features">
+    <div class="section-inner">
+      <span class="section-label" data-reveal>How It Works</span>
+      <h2 class="section-title" data-reveal>Built to adapt.<br>Designed to win.</h2>
+
+      <div class="features-grid">
+
+        <div class="glass-card feature-card" data-reveal>
+          <span class="feature-num">01</span>
+          <h3 class="feature-title">Adaptive Programming</h3>
+          <p class="feature-body">Your plan evolves daily — strength, volume, intensity — powered by real recovery signals, not a fixed schedule.</p>
+        </div>
+
+        <div class="glass-card feature-card" data-reveal>
+          <span class="feature-num">02</span>
+          <h3 class="feature-title">Form Intelligence</h3>
+          <p class="feature-body">Computer vision tracks your movement in real time. Instant corrections, zero guesswork, fewer injuries.</p>
+        </div>
+
+        <div class="glass-card feature-card" data-reveal>
+          <span class="feature-num">03</span>
+          <h3 class="feature-title">Recovery Engine</h3>
+          <p class="feature-body">PULSE reads your HRV, sleep, and stress signals. It knows exactly when to push and when to let you breathe.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       SECTION 3 — SOCIAL PROOF
+       ═══════════════════════════════════════════════════════ -->
+  <section class="social-section" id="social">
+    <div class="section-inner">
+
+      <div class="stats-row" data-reveal>
+        <div class="stat">
+          <span class="stat-num">50K+</span>
+          <span class="stat-label">Athletes</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">94%</span>
+          <span class="stat-label">Retention</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">3.2&times;</span>
+          <span class="stat-label">Faster Results</span>
+        </div>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="glass-card" data-reveal>
+          <p class="testimonial-quote">"After 6 weeks with PULSE, I hit a deadlift PR I'd been chasing for 2 years. The adaptive load management is unlike anything I've tried."</p>
+          <span class="testimonial-author">— Marcus T., Powerlifter</span>
+        </div>
+
+        <div class="glass-card" data-reveal>
+          <p class="testimonial-quote">"I travel constantly. PULSE adjusts my program on the fly — hotel gym, bodyweight, whatever. It just works, every single time."</p>
+          <span class="testimonial-author">— Layla R., Entrepreneur</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       SECTION 4 — PRICING
+       ═══════════════════════════════════════════════════════ -->
+  <section class="pricing-section" id="pricing">
+    <div class="section-inner">
+      <span class="section-label" data-reveal>Pricing</span>
+      <h2 class="section-title" data-reveal>Start free.<br>Scale when ready.</h2>
+
+      <div class="pricing-grid">
+
+        <!-- Starter -->
+        <div class="glass-card pricing-card" data-reveal>
+          <span class="pricing-tier">Starter</span>
+          <div class="pricing-price">Free</div>
+          <p class="pricing-desc">Everything you need to get started on your fitness journey.</p>
+          <hr class="pricing-divider">
+          <ul class="pricing-features">
+            <li>Basic activity tracking</li>
+            <li>2 AI plan adjustments / month</li>
+            <li>Community access</li>
+            <li>7-day workout history</li>
+          </ul>
+          <a href="#" class="pricing-btn">Get Started</a>
+        </div>
+
+        <!-- Pro (featured) -->
+        <div class="glass-card pricing-card pricing-card--featured" data-reveal>
+          <span class="pricing-badge">Most Popular</span>
+          <span class="pricing-tier">Pro</span>
+          <div class="pricing-price">$19<span>/ mo</span></div>
+          <p class="pricing-desc">Full AI coaching. Unlimited adaptations. Serious results.</p>
+          <hr class="pricing-divider">
+          <ul class="pricing-features">
+            <li>Full AI coaching engine</li>
+            <li>Unlimited plan adjustments</li>
+            <li>Real-time form analysis</li>
+            <li>Recovery &amp; HRV tracking</li>
+            <li>Priority support</li>
+          </ul>
+          <a href="#" class="pricing-btn pricing-btn--featured">Start Pro Free &rarr;</a>
+        </div>
+
+        <!-- Elite -->
+        <div class="glass-card pricing-card" data-reveal>
+          <span class="pricing-tier">Elite</span>
+          <div class="pricing-price">$49<span>/ mo</span></div>
+          <p class="pricing-desc">Everything in Pro, plus human-level coaching oversight.</p>
+          <hr class="pricing-divider">
+          <ul class="pricing-features">
+            <li>Everything in Pro</li>
+            <li>Monthly 1:1 coach review</li>
+            <li>Advanced biometrics dashboard</li>
+            <li>Early access to new features</li>
+            <li>Dedicated success manager</li>
+          </ul>
+          <a href="#" class="pricing-btn">Go Elite</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       SECTION 5 — CTA STRIP
+       ═══════════════════════════════════════════════════════ -->
+  <section class="cta-strip">
+    <div class="section-inner">
+      <span class="cta-strip-eyebrow" data-reveal>Start for free. No credit card.</span>
+      <h2 class="cta-strip-headline" data-reveal>Your transformation<br>starts today.</h2>
+      <a href="#" class="cta-strip-btn" data-reveal>Get PULSE Free &rarr;</a>
+    </div>
+  </section>
+
+
+  <script>
+    const obs = new IntersectionObserver(
+      entries => entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+      }),
+      { threshold: 0.15 }
+    );
+    document.querySelectorAll('[data-reveal]').forEach(el => obs.observe(el));
+  </script>
+
+</body>
+</html>
